@@ -1,1 +1,1 @@
-a
+There are multiple ways to view a profile. If you are logged in, click the "Me" icon on the navbar to go to your profile. If you are not logged in, click on the "MemeList" icon on the navbar. This will display all created MemeLists, from all users. Click on the user icon on a memelist card to navigate to the user who created it.
