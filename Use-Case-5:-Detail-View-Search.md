@@ -1,1 +1,1 @@
-a
+Perform the steps detailed in use case 5. Once you have done so, click on the black "i" inside the circle to the left of the plus sign on each of the meme list items. This will take you to a detail page for the meme you clicked on.
