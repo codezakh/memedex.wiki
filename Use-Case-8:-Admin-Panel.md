@@ -1,1 +1,3 @@
 To go to the admin panel, go to the /admin route , for example memedex-app.herokuapp.com/#/admin. From there, you can make changes to both users and memelists. I did not add a panel for changing memes because I only have a limited number of uses for the microsoft cognition api and I was afraid I would not have enough for testing.
+
+Only the admin user can access the admin panel. The admin user has username: admin and password: admin. Any other user will be redirected to the login page.
