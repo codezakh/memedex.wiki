@@ -1,1 +1,1 @@
-a
+To add a meme to a memelist, navigate to the home or landing page. Note that you must be logged in to add memes to a memelist. Once on the home page, click the plus sign on any of the memes you want to add to a memelist. Clicking the plus sign will cause a modal to appear, and you can choose the memelist you want to add your meme to by clicking on the name of the list within the modal. If you do not have any memelists, see Use Case 4 to create one.
