@@ -1,1 +1,1 @@
-a
+A user can create memelists to store their memes in. To create a memelist, click on the navbar icon which says "memelist". This will bring you to a page which contains a jumbotron with the text "Create a memelist, to save your favorite memes." This jumbotron has an input field with a button that says "Create". To create a memelist, type the title in the input box, and press the "Create" button. To add memes to a memelist, see step
